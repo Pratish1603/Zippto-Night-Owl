@@ -1,0 +1,7 @@
+issue,rows_affected,fix,before,after
+Duplicate order_id rows,3702,"Keep one row per order_id, app row first",340249,336547
+Non-standard city spellings (raw rows),102359,Map to four city names,13,4
+UTC timestamps (raw rows),102224,Convert to IST,340249,340249
+Test orders (after deduplication),900,Remove,336547,335647
+Refund rows (negative),10005,Separate and link to original order,335647,325642
+Cancelled rows,8661,Exclude from delivered orders,325642,316981

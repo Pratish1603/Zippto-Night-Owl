@@ -1,0 +1,20 @@
+{
+  "raw_rows": 340249,
+  "unique_order_ids_after_dedup": 336547,
+  "duplicate_order_rows_removed": 3702,
+  "exact_duplicate_rows": 1133,
+  "utc_timestamp_rows": 102224,
+  "test_rows_removed_after_dedup": 900,
+  "clean_delivered_orders_all_weeks": 316981,
+  "clean_refund_rows": 10005,
+  "clean_cancelled_rows": 8661,
+  "delivered_orders_since_launch": 173726,
+  "night_orders_since_launch": 29343,
+  "day_orders_since_launch": 144383,
+  "refund_rows_linked_to_original_order": 10005,
+  "unknown_city_values_after_mapping": 0,
+  "analysis_start_since_launch": "2026-09-28",
+  "analysis_end": "2026-11-22",
+  "night_store_nights_included": 896,
+  "night_store_cost_total_inr": 2060800.0
+}
